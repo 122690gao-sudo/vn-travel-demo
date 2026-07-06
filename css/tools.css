@@ -1,0 +1,197 @@
+/* ==========================================
+   tools.css
+========================================== */
+
+.tool-card{
+
+    background:#FFFFFF;
+
+    border:1px solid #E7E4DE;
+
+    border-radius:20px;
+
+    padding:22px;
+
+}
+
+.tool-card h3{
+
+    font-size:18px;
+
+    margin-bottom:8px;
+
+}
+
+.tool-card p{
+
+    color:#777;
+
+    line-height:1.8;
+
+    margin-bottom:18px;
+
+}
+
+.tool-card a{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:12px 20px;
+
+    border-radius:14px;
+
+    background:#111111;
+
+    color:#FFFFFF;
+
+    transition:.25s;
+
+}
+
+.tool-card a:hover{
+
+    opacity:.85;
+
+}
+
+
+
+/* ==========================
+   Currency
+========================== */
+
+.tool-card label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:14px;
+
+    color:#777;
+
+}
+
+.tool-card input{
+
+    width:100%;
+
+    height:50px;
+
+    border:1px solid #E7E4DE;
+
+    border-radius:14px;
+
+    padding:0 16px;
+
+    margin-bottom:16px;
+
+    background:#FAFAF8;
+
+}
+
+.tool-card button{
+
+    width:100%;
+
+    height:48px;
+
+    border-radius:14px;
+
+    background:#111111;
+
+    color:white;
+
+    margin-bottom:18px;
+
+}
+
+#result{
+
+    text-align:center;
+
+    font-size:24px;
+
+}
+
+
+
+/* ==========================
+   Info List
+========================== */
+
+.info-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+.info-item{
+
+    background:white;
+
+    border:1px solid #E7E4DE;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    font-size:15px;
+
+}
+
+
+
+/* ==========================
+   Hotel
+========================== */
+
+.button-group{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.button-group button{
+
+    flex:1;
+
+    margin:0;
+
+}
+
+.tool-card hr{
+
+    border:none;
+
+    border-top:1px solid #EFEDE8;
+
+    margin:18px 0;
+
+}
+
+
+
+/* ==========================
+   Mobile
+========================== */
+
+@media(max-width:480px){
+
+.button-group{
+
+    flex-direction:column;
+
+}
+
+}
